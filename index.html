@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Quiz App</title>
+  <link href="favicon-32x32.png" rel="shortcut icon" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <!-- Username + Category selection -->
+  <div class="start_screen active">
+    <h2>Welcome to the Quiz</h2>
+    <input type="text" id="username" placeholder="Enter your name">
+    <h3>Select a Category</h3>
+    <select id="categorySelect">
+      <option value="java">Java</option>
+      <option value="python">Python</option>
+      <option value="html">HTML</option>
+      <option value="css">CSS</option>
+      <option value="javascript">JavaScript</option>
+    </select>
+    <button id="startBtn">Start Quiz</button>
+  </div>
+
+  <!-- Quiz Box -->
+  <div class="quiz_box">
+    <header>
+      <div class="title">Quiz</div>
+      <div class="timer">
+        <div class="time_left_txt">Time Left</div>
+        <div class="timer_sec">15</div>
+      </div>
+    </header>
+    <section>
+      <div class="que_text"></div>
+      <div class="option_list"></div>
+      <div class="explanation"></div>
+      <div class="progress"><div class="progress_fill"></div></div>
+    </section>
+    <footer>
+      <button class="next_btn">Next</button>
+    </footer>
+  </div>
+
+  <!-- Result + Review -->
+  <div class="result_box">
+    <div class="icon"><i class="fas fa-crown"></i></div>
+    <div class="complete_text"></div>
+    <div class="score_text"></div>
+    <div class="buttons">
+      <button class="restart">Replay</button>
+      <button class="quit">Quit</button>
+    </div>
+    <div class="review_answers"></div>
+  </div>
+
+  <noscript><p style="color:white; text-align:center;">⚠️ Please enable JavaScript to use this quiz app.</p></noscript>
+
+  <script src="questions.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
